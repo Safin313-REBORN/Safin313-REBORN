@@ -1,0 +1,205 @@
+{
+  "username": "Safin313-REBORN",
+  "headerName": "SAFIN",
+  "role": "Frontend Developer · Embedded Systems & Robotics",
+  "location": "Dhaka, Bangladesh",
+  "about": [
+    {
+      "type": "feat",
+      "message": "building ORoX, my own IoT-based personal AI robot",
+      "when": "today"
+    },
+    {
+      "type": "learn",
+      "message": "cybersecurity, CTF challenges and ethical hacking",
+      "when": "this week"
+    },
+    {
+      "type": "research",
+      "message": "co-authoring ML and epidemiology papers (iCONEECT 2026)",
+      "when": "this month"
+    },
+    {
+      "type": "ship",
+      "message": "MOCHI AI: ESP32 robot with a 73-emotion face engine",
+      "when": "last month"
+    },
+    {
+      "type": "lead",
+      "message": "executive member, Computer Programming Club (CPC)",
+      "when": "2025"
+    },
+    {
+      "type": "init",
+      "message": "started B.Sc. in CSE at DIU, Programming Hero Batch 13",
+      "when": "2025"
+    }
+  ],
+  "stack": [
+    "html5",
+    "css3",
+    "javascript",
+    "react",
+    "tailwindcss",
+    "bootstrap",
+    "nodedotjs",
+    "express",
+    "mongodb",
+    "mysql",
+    "firebase",
+    "c",
+    "cplusplus",
+    "python",
+    "java",
+    "git"
+  ],
+  "projects": [
+    {
+      "name": "ORoX",
+      "url": "https://safin313-reborn.github.io",
+      "description": "My own IoT-based personal AI robot",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "tags": [
+        "IoT",
+        "Robotics",
+        "AI"
+      ]
+    },
+    {
+      "name": "MOCHI AI",
+      "url": "https://safin313-reborn.github.io",
+      "description": "ESP32 companion robot: dual-OLED, 73-emotion face engine, AI chat, mini-games",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "tags": [
+        "ESP32",
+        "Embedded",
+        "AI"
+      ]
+    },
+    {
+      "name": "PawsHome",
+      "url": "https://pawshome.vercel.app",
+      "description": "MERN pet adoption platform with JWT auth, Firebase and Framer Motion",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": [
+        "MERN",
+        "Firebase",
+        "Full-stack"
+      ]
+    },
+    {
+      "name": "SleepGuard ML",
+      "url": "https://safin313-reborn.github.io",
+      "description": "Sleep apnea risk prediction from SpO2 and heart rate (iCONEECT 2026)",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": [
+        "scikit-learn",
+        "SMOTE",
+        "Research"
+      ]
+    },
+    {
+      "name": "Apple Tile Gallery",
+      "url": "https://safin313-reborn.github.io",
+      "description": "Media gallery built with Next.js and TypeScript",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": [
+        "Next.js",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://safin313-reborn.github.io",
+      "description": "Personal site: projects, skills, robotics, IoT, cybersecurity, achievements",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": [
+        "Web",
+        "Portfolio"
+      ]
+    },
+    {
+      "name": "Beecrowd Solutions",
+      "repo": "Safin313-REBORN/Beecrowd_Problem_Solving",
+      "description": "Competitive programming solutions to Beecrowd problems",
+      "language": "C",
+      "languageColor": "#555555",
+      "tags": [
+        "C",
+        "Algorithms"
+      ]
+    },
+    {
+      "name": "CTF Writeups",
+      "description": "Cybersecurity challenge solutions - coming soon",
+      "language": "Markdown",
+      "languageColor": "#083fa1",
+      "tags": [
+        "Security",
+        "Linux"
+      ],
+      "comingSoon": true
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Safin313-REBORN"
+    },
+    {
+      "label": "Portfolio",
+      "icon": "googlechrome",
+      "url": "https://safin313-reborn.github.io"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/saharia-hassan-safin/"
+    },
+    {
+      "label": "Fiverr",
+      "icon": "fiverr",
+      "url": "https://www.fiverr.com/shahariarsaf892"
+    }
+  ],
+  "accent": "red",
+  "achievements": [
+    {
+      "title": "Ctrl+V Hackathon",
+      "result": "Winner",
+      "source": ""
+    },
+    {
+      "title": "iCONEECT 2026",
+      "result": "Published paper (co-author)",
+      "source": ""
+    },
+    {
+      "title": "Titas Gas Training",
+      "result": "Certificate of Appreciation",
+      "source": ""
+    },
+    {
+      "title": "DIU Take Off Contest",
+      "result": "Volunteer and Finalist",
+      "source": ""
+    },
+    {
+      "title": "Unlock The Algorithm",
+      "result": "Finalist",
+      "source": ""
+    },
+    {
+      "title": "Cisco Cybersecurity",
+      "result": "Certified",
+      "source": ""
+    }
+  ]
+}

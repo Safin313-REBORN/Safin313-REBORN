@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1280" height="296" viewBox="0 0 1280 296" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Achievements">
+<title>Achievements</title>
+<style>
+    @font-face{font-family:'JBM1280x296';src:url(data:font/woff2;base64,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) format('woff2');font-weight:400;font-style:normal;}
+    svg{background:#FBF3EC;}
+    .txt{font-family:'JBM1280x296',monospace;fill:#1E0B0C;}
+    .sub{font-family:'JBM1280x296',monospace;fill:#7A5E5A;}
+    .card-border{fill:none;stroke:#EAD3CC;stroke-width:2;}
+    .pop{opacity:1;transform:scale(1);transform-box:fill-box;transform-origin:center;}
+    .bg-sq{opacity:.3;}
+    .sweep{opacity:0;}
+    .drop,.flip{transform-box:fill-box;transform-origin:center;}
+    .sample-tag{font-family:'JBM1280x296',monospace;fill:#7A5E5A;font-size:13px;}
+    @media (prefers-reduced-motion: no-preference){
+      .pop{animation:pop 14s ease-in-out infinite;animation-delay:calc(var(--i, 0) * 25ms);}
+      .sweep{animation:sweep 14s ease-in-out infinite;}
+      .bg-sq{animation:bgflicker 14s ease-in-out infinite;animation-delay:calc(var(--i,0) * 11ms);}
+      .fill-bar{animation:fillbar 14s ease-in-out infinite;}
+      .done-text{animation:donetext 14s ease-in-out infinite;}
+      .drop{animation:drop 14s ease-in-out infinite;animation-delay:calc(var(--i,0) * 70ms);}
+      .flip{animation:flip 14s ease-in-out infinite;animation-delay:calc(var(--i,0) * 90ms);}
+    }
+    @keyframes pop{
+      0%,100%{opacity:0;transform:scale(.3);}
+      7%{opacity:1;transform:scale(1);}
+      91%{opacity:1;transform:scale(1);}
+      96%{opacity:0;transform:scale(.3);}
+    }
+    @keyframes bgflicker{
+      0%,100%{opacity:.35;}
+      40%{opacity:.08;}
+      70%{opacity:.08;}
+      85%{opacity:.35;}
+    }
+    @keyframes sweep{
+      0%,15%{transform:translateX(-120%);opacity:0;}
+      20%{opacity:.8;}
+      45%{transform:translateX(220%);opacity:0;}
+      100%{transform:translateX(220%);opacity:0;}
+    }
+    @keyframes fillbar{
+      0%,100%{stroke-dashoffset:var(--len);}
+      60%{stroke-dashoffset:0;}
+      80%{stroke-dashoffset:0;}
+      95%{stroke-dashoffset:var(--len);}
+    }
+    @keyframes donetext{
+      0%,62%{opacity:0;}
+      68%,88%{opacity:1;}
+      96%,100%{opacity:0;}
+    }
+    @keyframes drop{
+      0%,100%{opacity:0;transform:translateY(-14px);}
+      8%{opacity:1;transform:translateY(0);}
+      91%{opacity:1;transform:translateY(0);}
+      96%{opacity:0;transform:translateY(-14px);}
+    }
+    @keyframes flip{
+      0%,100%{opacity:0;transform:scaleX(0);}
+      8%{opacity:1;transform:scaleX(1);}
+      91%{opacity:1;transform:scaleX(1);}
+      96%{opacity:0;transform:scaleX(0);}
+    }
+  </style>
+<rect x="0" y="0" width="1280" height="296" rx="14" fill="#FBF3EC"/>
+<rect x="1" y="1" width="1278" height="294" rx="14" class="card-border"/>
+<text x="40" y="44" class="txt" font-size="26" font-weight="700">Achievements</text><g class="flip" style="--i:0">
+      <rect x="40" y="76" width="380" height="90" rx="14" fill="none" stroke="#EAD3CC" stroke-width="2"/>
+      <rect x="64" y="102" width="10" height="10" rx="2" fill="#B50E13"/><rect x="76" y="102" width="10" height="10" rx="2" fill="#E1141A"/><rect x="88" y="102" width="10" height="10" rx="2" fill="#B50E13"/><rect x="64" y="114" width="10" height="10" rx="2" fill="#E1141A"/><rect x="76" y="114" width="10" height="10" rx="2" fill="#9A0B10"/><rect x="88" y="114" width="10" height="10" rx="2" fill="#E1141A"/><rect x="64" y="126" width="10" height="10" rx="2" fill="#B50E13"/><rect x="76" y="126" width="10" height="10" rx="2" fill="#E1141A"/><rect x="88" y="126" width="10" height="10" rx="2" fill="#B50E13"/>
+      <text x="124" y="114" class="txt" font-size="19" font-weight="700">Ctrl+V Hackathon</text>
+      <text x="124" y="140" class="sub" font-size="15">Winner</text>
+    </g><g class="flip" style="--i:1">
+      <rect x="440" y="76" width="380" height="90" rx="14" fill="none" stroke="#EAD3CC" stroke-width="2"/>
+      <rect x="464" y="102" width="10" height="10" rx="2" fill="#B50E13"/><rect x="476" y="102" width="10" height="10" rx="2" fill="#E1141A"/><rect x="488" y="102" width="10" height="10" rx="2" fill="#B50E13"/><rect x="464" y="114" width="10" height="10" rx="2" fill="#E1141A"/><rect x="476" y="114" width="10" height="10" rx="2" fill="#9A0B10"/><rect x="488" y="114" width="10" height="10" rx="2" fill="#E1141A"/><rect x="464" y="126" width="10" height="10" rx="2" fill="#B50E13"/><rect x="476" y="126" width="10" height="10" rx="2" fill="#E1141A"/><rect x="488" y="126" width="10" height="10" rx="2" fill="#B50E13"/>
+      <text x="524" y="114" class="txt" font-size="19" font-weight="700">iCONEECT 2026</text>
+      <text x="524" y="140" class="sub" font-size="15">Published paper (co-author)</text>
+    </g><g class="flip" style="--i:2">
+      <rect x="840" y="76" width="380" height="90" rx="14" fill="none" stroke="#EAD3CC" stroke-width="2"/>
+      <rect x="864" y="102" width="10" height="10" rx="2" fill="#B50E13"/><rect x="876" y="102" width="10" height="10" rx="2" fill="#E1141A"/><rect x="888" y="102" width="10" height="10" rx="2" fill="#B50E13"/><rect x="864" y="114" width="10" height="10" rx="2" fill="#E1141A"/><rect x="876" y="114" width="10" height="10" rx="2" fill="#9A0B10"/><rect x="888" y="114" width="10" height="10" rx="2" fill="#E1141A"/><rect x="864" y="126" width="10" height="10" rx="2" fill="#B50E13"/><rect x="876" y="126" width="10" height="10" rx="2" fill="#E1141A"/><rect x="888" y="126" width="10" height="10" rx="2" fill="#B50E13"/>
+      <text x="924" y="114" class="txt" font-size="19" font-weight="700">Titas Gas Training</text>
+      <text x="924" y="140" class="sub" font-size="15">Certificate of Appreciation</text>
+    </g><g class="flip" style="--i:3">
+      <rect x="40" y="186" width="380" height="90" rx="14" fill="none" stroke="#EAD3CC" stroke-width="2"/>
+      <rect x="64" y="212" width="10" height="10" rx="2" fill="#B50E13"/><rect x="76" y="212" width="10" height="10" rx="2" fill="#E1141A"/><rect x="88" y="212" width="10" height="10" rx="2" fill="#B50E13"/><rect x="64" y="224" width="10" height="10" rx="2" fill="#E1141A"/><rect x="76" y="224" width="10" height="10" rx="2" fill="#9A0B10"/><rect x="88" y="224" width="10" height="10" rx="2" fill="#E1141A"/><rect x="64" y="236" width="10" height="10" rx="2" fill="#B50E13"/><rect x="76" y="236" width="10" height="10" rx="2" fill="#E1141A"/><rect x="88" y="236" width="10" height="10" rx="2" fill="#B50E13"/>
+      <text x="124" y="224" class="txt" font-size="19" font-weight="700">DIU Take Off Contest</text>
+      <text x="124" y="250" class="sub" font-size="15">Volunteer and Finalist</text>
+    </g><g class="flip" style="--i:4">
+      <rect x="440" y="186" width="380" height="90" rx="14" fill="none" stroke="#EAD3CC" stroke-width="2"/>
+      <rect x="464" y="212" width="10" height="10" rx="2" fill="#B50E13"/><rect x="476" y="212" width="10" height="10" rx="2" fill="#E1141A"/><rect x="488" y="212" width="10" height="10" rx="2" fill="#B50E13"/><rect x="464" y="224" width="10" height="10" rx="2" fill="#E1141A"/><rect x="476" y="224" width="10" height="10" rx="2" fill="#9A0B10"/><rect x="488" y="224" width="10" height="10" rx="2" fill="#E1141A"/><rect x="464" y="236" width="10" height="10" rx="2" fill="#B50E13"/><rect x="476" y="236" width="10" height="10" rx="2" fill="#E1141A"/><rect x="488" y="236" width="10" height="10" rx="2" fill="#B50E13"/>
+      <text x="524" y="224" class="txt" font-size="19" font-weight="700">Unlock The Algorithm</text>
+      <text x="524" y="250" class="sub" font-size="15">Finalist</text>
+    </g><g class="flip" style="--i:5">
+      <rect x="840" y="186" width="380" height="90" rx="14" fill="none" stroke="#EAD3CC" stroke-width="2"/>
+      <rect x="864" y="212" width="10" height="10" rx="2" fill="#B50E13"/><rect x="876" y="212" width="10" height="10" rx="2" fill="#E1141A"/><rect x="888" y="212" width="10" height="10" rx="2" fill="#B50E13"/><rect x="864" y="224" width="10" height="10" rx="2" fill="#E1141A"/><rect x="876" y="224" width="10" height="10" rx="2" fill="#9A0B10"/><rect x="888" y="224" width="10" height="10" rx="2" fill="#E1141A"/><rect x="864" y="236" width="10" height="10" rx="2" fill="#B50E13"/><rect x="876" y="236" width="10" height="10" rx="2" fill="#E1141A"/><rect x="888" y="236" width="10" height="10" rx="2" fill="#B50E13"/>
+      <text x="924" y="224" class="txt" font-size="19" font-weight="700">Cisco Cybersecurity</text>
+      <text x="924" y="250" class="sub" font-size="15">Certified</text>
+    </g>
+</svg>
